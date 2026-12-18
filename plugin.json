@@ -1,0 +1,17 @@
+{
+  "name": "ctr-commercial-lease-office-warehouse",
+  "displayName": "Soạn thảo Hợp đồng thuê văn phòng, mặt bằng kinh doanh và kho bãi",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ctr-commercial-lease-office-warehouse",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Soạn thảo Hợp đồng thuê văn phòng, mặt bằng kinh doanh và kho bãi - Hợp đồng thuê văn phòng | AI Skill Hợp đồng & NĐ 30",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ctr-commercial-lease-office-warehouse cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ctr-commercial-lease-office-warehouse"
+  ]
+}
